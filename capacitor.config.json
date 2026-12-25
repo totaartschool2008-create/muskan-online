@@ -1,0 +1,8 @@
+{
+  "appId": "in.muskanonline.app",
+  "appName": "Muskan Online",
+  "webDir": ".",
+  "server": {
+    "androidScheme": "https"
+  }
+}

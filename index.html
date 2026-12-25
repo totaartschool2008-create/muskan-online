@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#14213d">
+  <meta name="description" content="Muskan Online — shopping, digital services and Tota Art Gallery.">
+  <title>Muskan Online | Your Digital Shopping Destination</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="top-left"><span>☎ <a href="tel:9064540748">9064540748</a></span><span>✉ <a href="mailto:support@example.invalid">Support email (edit in settings)</a></span></div>
+    <div class="top-right">
+      <select id="languageSelect" aria-label="Language"><option>English</option><option>বাংলা</option><option>हिन्दी</option></select>
+      <select id="countrySelect" aria-label="Country"><option>India</option><option>Bangladesh</option><option>United States</option></select>
+      <button id="themeToggle" class="text-button" type="button">☾ Dark mode</button>
+    </div>
+  </div>
+  <div class="ticker"><strong>LIVE NOTICE</strong><div class="ticker-window"><div id="tickerText">Welcome to Muskan Online • Explore new arrivals • Tota Art Gallery is coming soon</div></div></div>
+  <header class="main-header">
+    <a class="brand" href="#" aria-label="Muskan Online home"><img src="assets/logo.svg" alt=""><span><b>MUSKAN ONLINE</b><small>Your digital shopping destination</small></span></a>
+    <form id="searchForm" class="search"><select id="categorySearch" aria-label="Search category"><option value="all">All</option><option>Fashion</option><option>Electronics</option><option>Computers</option><option>Books</option><option>Home & Kitchen</option><option>Stationery</option><option>Tota Art Gallery</option></select><input id="searchInput" type="search" placeholder="Search products, brands and more..." aria-label="Search products"><button aria-label="Search">⌕</button></form>
+    <nav class="header-actions">
+      <button class="nav-action" id="accountButton">Hello, sign in<br><b>Account ▾</b></button>
+      <button class="nav-action" data-panel="orders">Returns<br><b>& Orders</b></button>
+      <button class="nav-action" data-panel="wishlist">♡<br><b>Wishlist</b></button>
+      <button class="nav-action" data-panel="cart">🛒<br><b>Cart <span id="cartCount">0</span></b></button>
+    </nav>
+  </header>
+  <nav class="subnav">
+    <button class="hamburger" id="menuToggle">☰ All</button>
+    <a href="#home">Home</a><a href="#deals">Deals & Coupons</a><a href="#best">Best Sellers</a><a href="#new">New Releases</a><a href="#digital">Digital Hub</a><a href="#gallery">Tota Art Gallery</a><a href="#services">Services</a><a href="#footer">Help</a>
+  </nav>
+
+  <main id="home">
+    <section class="hero" id="hero">
+      <div class="hero-copy"><span class="eyebrow">WELCOME TO MUSKAN ONLINE</span><h1>Discover more.<br><em>Shop smarter.</em></h1><p>Explore everyday essentials, electronics, books, stationery and creative art supplies — all in one place.</p><div class="hero-buttons"><a class="btn primary" href="#products">Explore products</a><a class="btn ghost" href="#gallery">Explore Tota Art Gallery</a></div></div>
+      <div class="hero-image" id="heroImage"><div class="hero-image-label">Your next favourite find is here</div><div class="hero-dots" id="heroDots"></div></div>
+    </section>
+
+    <section class="quick-links">
+      <a href="#best">⭐ Best Sellers</a><a href="#new">✨ New Releases</a><a href="#deals">🏷 Deals & Coupons</a><a href="#digital">💻 Digital Hub</a><a href="#services">🧰 Services</a><a href="#music">🎵 Music Library</a>
+    </section>
+
+    <section class="section" id="deals"><div class="section-heading"><div><span class="eyebrow">DON'T MISS OUT</span><h2>Deals & featured collections</h2></div><span class="muted">Demo offers — configure real offers in admin</span></div><div class="promo-grid"><article class="promo-card promo-dark"><span>CREATIVE CORNER</span><h3>Make room<br>for imagination.</h3><a href="#gallery">Explore art supplies →</a></article><article class="promo-card promo-orange"><span>SMART FINDS</span><h3>Everyday picks<br>for every day.</h3><a href="#products">Shop collection →</a></article><article class="promo-card promo-green"><span>MEMBER BENEFITS</span><h3>Discover more<br>with Muskan.</h3><a href="#membership">View plans →</a></article></div></section>
+
+    <section class="section" id="best"><div class="section-heading"><div><span class="eyebrow">CUSTOMER FAVOURITES</span><h2>Best sellers</h2></div><a href="#products" class="link">View all →</a></div><div class="product-grid" id="bestProducts"></div></section>
+    <section class="section" id="new"><div class="section-heading"><div><span class="eyebrow">JUST ARRIVED</span><h2>New releases</h2></div><a href="#products" class="link">View all →</a></div><div class="product-grid" id="newProducts"></div></section>
+
+    <section class="section" id="products"><div class="section-heading"><div><span class="eyebrow">THE STORE</span><h2>Shop by category</h2></div><select id="sortSelect" class="select-control"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></div><div class="category-chips" id="categoryChips"></div><div class="product-grid" id="allProducts"></div></section>
+
+    <section class="section feature-band" id="digital"><div><span class="eyebrow">MUSKAN DIGITAL HUB</span><h2>More than a store.</h2><p>Discover digital content, devices, useful tools, programs and member features in one convenient hub.</p></div><div class="hub-grid"><a href="#music">Digital content & devices</a><a href="#membership">Programs & features</a><a href="#services">Digital tools</a><a href="#membership">Membership & subscriptions</a><a href="#footer">Help & settings</a><a href="#seller">Sell with Muskan</a></div></section>
+
+    <section class="section gallery-section" id="gallery"><div class="section-heading"><div><span class="eyebrow">CREATIVITY LIVES HERE</span><h2>Tota Art Gallery</h2><p class="muted">Art materials, sketchbooks, colours, brushes and creative inspiration.</p></div><a class="btn outline" href="#products" data-category-link="Tota Art Gallery">Explore gallery</a></div></section>
+
+    <section class="section split-sections" id="services"><article><span class="eyebrow">DIGITAL SERVICES</span><h2>Services made simpler.</h2><p>Browse available services, submit an inquiry and follow your request from your account.</p><a class="btn primary" href="#account">Explore services</a></article><article id="membership"><span class="eyebrow">MEMBERSHIP</span><h2>Choose how you shop.</h2><div class="plan-row"><div><b>Customer</b><small>Shop for personal needs</small></div><div><b>Retailer</b><small>Retail buying and selling</small></div><div><b>Distributor</b><small>Bulk order enquiries</small></div></div><p class="muted tiny">Plans, prices and commissions are placeholders and must be configured before launch.</p></article></section>
+
+    <section class="section music-panel" id="music"><div><span class="eyebrow">MUSKAN MUSIC LIBRARY</span><h2>Listen. Create. Share.</h2><p>Creator submissions and music uploads can be enabled after rights, moderation and storage workflows are configured.</p></div><button class="btn outline" data-panel="music">Creator information</button></section>
+
+    <section class="section community"><div><div><span class="eyebrow">YOUR EXPERIENCE MATTERS</span><h2>Rate Muskan Online</h2><p>Share your feedback about the website. Ratings are saved locally in this demo; connect the backend before public launch.</p></div><div class="rating-box"><div class="stars" id="ratingStars" aria-label="Rate this website"><button data-rating="1">☆</button><button data-rating="2">☆</button><button data-rating="3">☆</button><button data-rating="4">☆</button><button data-rating="5">☆</button></div><textarea id="reviewText" placeholder="Write a short review..."></textarea><button class="btn primary" id="submitReview">Submit review</button><div id="reviewSummary" class="muted tiny">No public ratings yet.</div></div></div></section>
+  </main>
+
+  <footer id="footer">
+    <button class="back-top" id="backTop">↑ Back to top</button>
+    <div class="footer-columns">
+      <div><h3>Get to know us</h3><a href="#home">About Muskan Online</a><a href="#home">Careers</a><a href="#home">Press release</a><a href="#home">Our story</a></div>
+      <div><h3>Connect with us</h3><a href="#">Facebook</a><a href="#">Instagram</a><a href="#">YouTube</a><a href="#">X / Twitter</a></div>
+      <div id="seller"><h3>Make money with us</h3><a href="#account">Sell on Muskan Online</a><a href="#account">Become an affiliate</a><a href="#account">Advertise your products</a><a href="#account">Fulfilment by Muskan</a><a href="#account">Build your brand</a></div>
+      <div><h3>Let us help you</h3><a href="#account">Your account</a><a href="#account">Your orders</a><a href="#account">Return centre</a><a href="#account">Product safety alerts</a><a href="#account">Purchase protection</a><a href="#account">Customer service</a></div>
+    </div>
+    <div class="footer-brand"><img src="assets/logo.svg" alt=""><b>MUSKAN ONLINE</b><select id="footerLanguage"><option>English</option><option>বাংলা</option><option>हिन्दी</option></select><select id="footerCountry"><option>India</option><option>Bangladesh</option></select></div>
+    <div class="legal"><a href="#">Conditions of Use & Sale</a><a href="#">Privacy Notice</a><a href="#">Interest-Based Ads</a></div>
+
+    <div class="media-admin-link" style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+      <a href="login.html">Login / Register</a>
+      <a href="account.html">My Account</a>
+      <a href="seller.html">Seller Panel</a>
+      <a href="admin.html">Admin Panel</a>
+      <a href="wallet.html">Wallet / Passbook</a>
+    </div>
+    <div class="media-admin-link"><button id="mediaManagerButton" class="text-button" type="button">Site media manager (demo)</button></div>
+    <p class="copyright">© 2026–2027 Muskan Online. All rights reserved. Affiliate links, if enabled, will be clearly disclosed.</p>
+  </footer>
+
+  <div class="toast" id="toast" role="status"></div>
+  <div class="modal-backdrop" id="modalBackdrop"><section class="modal" role="dialog" aria-modal="true"><button class="modal-close" id="modalClose">×</button><div id="modalContent"></div></section></div>
+  <script src="app.js"></script>
+</body>
+</html>
